@@ -1,0 +1,135 @@
+{
+  "source_file": "C:\\Users\\GEEKrar\\Desktop\\New folder\\MachineLearningCSV (1)\\MachineLearningCVE\\cleaned_dataset\\feature_selection_results\\all_feature_scores.csv",
+  "rows": 68,
+  "columns": 2,
+  "column_names": [
+    "Feature",
+    "MI_Score"
+  ],
+  "task": "anomaly_detection",
+  "label_column": null,
+  "feature_columns": [
+    "MI_Score"
+  ],
+  "test_rows": 14,
+  "constant_features_removed": [],
+  "constant_features_removed_count": 0,
+  "column_profiles": [
+    {
+      "name": "Feature",
+      "dtype": "str",
+      "missing_count": 0,
+      "unique_count": 68,
+      "kind": "categorical",
+      "chart_labels": [
+        "Fwd Header Length",
+        "Fwd Header Length.1",
+        "Flow IAT Max",
+        "Flow Duration",
+        "Average Packet Size",
+        "Packet Length Mean",
+        "Flow Packets/s",
+        "Fwd IAT Max",
+        "Flow IAT Mean",
+        "Fwd Packets/s",
+        "Fwd IAT Mean",
+        "Max Packet Length",
+        "Other"
+      ],
+      "chart_values": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        56
+      ]
+    },
+    {
+      "name": "MI_Score",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 68,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-0.00173, 0.173]",
+        "(0.173, 0.346]",
+        "(0.346, 0.518]",
+        "(0.518, 0.691]",
+        "(0.691, 0.864]",
+        "(0.864, 1.037]",
+        "(1.037, 1.209]",
+        "(1.209, 1.382]",
+        "(1.382, 1.555]",
+        "(1.555, 1.728]"
+      ],
+      "chart_values": [
+        8,
+        3,
+        3,
+        7,
+        5,
+        8,
+        2,
+        9,
+        11,
+        12
+      ]
+    }
+  ],
+  "feature_importance": {
+    "available": false,
+    "reason": "This model does not provide standard feature importance.",
+    "items": []
+  },
+  "anomaly_counts": {
+    "Anomaly": 7,
+    "Normal": 7
+  },
+  "anomaly_distribution": {
+    "labels": [
+      "Anomaly",
+      "Normal"
+    ],
+    "values": [
+      7,
+      7
+    ],
+    "total": 14
+  },
+  "anomaly_score_distribution": {
+    "labels": [
+      "(-0.0501, -0.0279]",
+      "(-0.0279, -0.00596]",
+      "(-0.00596, 0.016]",
+      "(0.016, 0.0379]",
+      "(0.0379, 0.0599]",
+      "(0.0599, 0.0818]",
+      "(0.0818, 0.104]",
+      "(0.104, 0.126]",
+      "(0.126, 0.148]",
+      "(0.148, 0.17]"
+    ],
+    "values": [
+      3,
+      4,
+      0,
+      3,
+      1,
+      0,
+      2,
+      0,
+      0,
+      1
+    ],
+    "total": 14
+  },
+  "anomaly_note": "These are model predictions, not confirmed attacks. Ground-truth labels are not available."
+}

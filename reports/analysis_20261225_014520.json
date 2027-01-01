@@ -1,0 +1,2390 @@
+{
+  "source_file": "C:\\Users\\GEEKrar\\Desktop\\New folder\\MachineLearningCSV (1)\\MachineLearningCVE\\Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv",
+  "rows": 225745,
+  "columns": 79,
+  "column_names": [
+    "Destination Port",
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Min",
+    "Fwd Packet Length Mean",
+    "Fwd Packet Length Std",
+    "Bwd Packet Length Max",
+    "Bwd Packet Length Min",
+    "Bwd Packet Length Mean",
+    "Bwd Packet Length Std",
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "Flow IAT Mean",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Mean",
+    "Fwd IAT Std",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Total",
+    "Bwd IAT Mean",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Bwd IAT Min",
+    "Fwd PSH Flags",
+    "Bwd PSH Flags",
+    "Fwd URG Flags",
+    "Bwd URG Flags",
+    "Fwd Header Length",
+    "Bwd Header Length",
+    "Fwd Packets/s",
+    "Bwd Packets/s",
+    "Min Packet Length",
+    "Max Packet Length",
+    "Packet Length Mean",
+    "Packet Length Std",
+    "Packet Length Variance",
+    "FIN Flag Count",
+    "SYN Flag Count",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "CWE Flag Count",
+    "ECE Flag Count",
+    "Down/Up Ratio",
+    "Average Packet Size",
+    "Avg Fwd Segment Size",
+    "Avg Bwd Segment Size",
+    "Fwd Header Length.1",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Packets/Bulk",
+    "Fwd Avg Bulk Rate",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Bwd Avg Bulk Rate",
+    "Subflow Fwd Packets",
+    "Subflow Fwd Bytes",
+    "Subflow Bwd Packets",
+    "Subflow Bwd Bytes",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward",
+    "act_data_pkt_fwd",
+    "min_seg_size_forward",
+    "Active Mean",
+    "Active Std",
+    "Active Max",
+    "Active Min",
+    "Idle Mean",
+    "Idle Std",
+    "Idle Max",
+    "Idle Min",
+    "Label"
+  ],
+  "task": "classification",
+  "label_column": "Label",
+  "feature_columns": [
+    "Destination Port",
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Min",
+    "Fwd Packet Length Mean",
+    "Fwd Packet Length Std",
+    "Bwd Packet Length Max",
+    "Bwd Packet Length Min",
+    "Bwd Packet Length Mean",
+    "Bwd Packet Length Std",
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "Flow IAT Mean",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Mean",
+    "Fwd IAT Std",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Total",
+    "Bwd IAT Mean",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Bwd IAT Min",
+    "Fwd PSH Flags",
+    "Fwd Header Length",
+    "Bwd Header Length",
+    "Fwd Packets/s",
+    "Bwd Packets/s",
+    "Min Packet Length",
+    "Max Packet Length",
+    "Packet Length Mean",
+    "Packet Length Std",
+    "Packet Length Variance",
+    "FIN Flag Count",
+    "SYN Flag Count",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "ECE Flag Count",
+    "Down/Up Ratio",
+    "Average Packet Size",
+    "Avg Fwd Segment Size",
+    "Avg Bwd Segment Size",
+    "Fwd Header Length.1",
+    "Subflow Fwd Packets",
+    "Subflow Fwd Bytes",
+    "Subflow Bwd Packets",
+    "Subflow Bwd Bytes",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward",
+    "act_data_pkt_fwd",
+    "min_seg_size_forward",
+    "Active Mean",
+    "Active Std",
+    "Active Max",
+    "Active Min",
+    "Idle Mean",
+    "Idle Std",
+    "Idle Max",
+    "Idle Min"
+  ],
+  "test_rows": 45149,
+  "constant_features_removed": [
+    "Bwd PSH Flags",
+    "Fwd URG Flags",
+    "Bwd URG Flags",
+    "CWE Flag Count",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Packets/Bulk",
+    "Fwd Avg Bulk Rate",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Bwd Avg Bulk Rate"
+  ],
+  "constant_features_removed_count": 10,
+  "column_profiles": [
+    {
+      "name": "Destination Port",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 23950,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-65.532, 6553.2]",
+        "(6553.2, 13106.4]",
+        "(13106.4, 19659.6]",
+        "(19659.6, 26212.8]",
+        "(26212.8, 32766.0]",
+        "(32766.0, 39319.2]",
+        "(39319.2, 45872.4]",
+        "(45872.4, 52425.6]",
+        "(52425.6, 58978.8]",
+        "(58978.8, 65532.0]"
+      ],
+      "chart_values": [
+        184523,
+        2317,
+        1709,
+        1725,
+        1802,
+        2585,
+        1763,
+        5533,
+        13148,
+        10640
+      ]
+    },
+    {
+      "name": "Flow Duration",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 187752,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-120000.938, 11999992.8]",
+        "(11999992.8, 23999986.6]",
+        "(23999986.6, 35999980.4]",
+        "(35999980.4, 47999974.2]",
+        "(47999974.2, 59999968.0]",
+        "(59999968.0, 71999961.8]",
+        "(71999961.8, 83999955.6]",
+        "(83999955.6, 95999949.4]",
+        "(95999949.4, 107999943.2]",
+        "(107999943.2, 119999937.0]"
+      ],
+      "chart_values": [
+        185731,
+        3158,
+        778,
+        359,
+        239,
+        3573,
+        15018,
+        7340,
+        6040,
+        3509
+      ]
+    },
+    {
+      "name": "Total Fwd Packets",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 297,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-0.931, 194.1]",
+        "(194.1, 387.2]",
+        "(387.2, 580.3]",
+        "(580.3, 773.4]",
+        "(773.4, 966.5]",
+        "(966.5, 1159.6]",
+        "(1159.6, 1352.7]",
+        "(1352.7, 1545.8]",
+        "(1545.8, 1738.9]",
+        "(1738.9, 1932.0]"
+      ],
+      "chart_values": [
+        225610,
+        85,
+        26,
+        10,
+        1,
+        3,
+        3,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "Total Backward Packets",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 367,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-2.942, 294.2]",
+        "(294.2, 588.4]",
+        "(588.4, 882.6]",
+        "(882.6, 1176.8]",
+        "(1176.8, 1471.0]",
+        "(1471.0, 1765.2]",
+        "(1765.2, 2059.4]",
+        "(2059.4, 2353.6]",
+        "(2353.6, 2647.8]",
+        "(2647.8, 2942.0]"
+      ],
+      "chart_values": [
+        225613,
+        84,
+        23,
+        13,
+        4,
+        2,
+        1,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "Total Length of Fwd Packets",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 3831,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-183.012, 18301.2]",
+        "(18301.2, 36602.4]",
+        "(36602.4, 54903.6]",
+        "(54903.6, 73204.8]",
+        "(73204.8, 91506.0]",
+        "(91506.0, 109807.2]",
+        "(109807.2, 128108.4]",
+        "(128108.4, 146409.6]",
+        "(146409.6, 164710.8]",
+        "(164710.8, 183012.0]"
+      ],
+      "chart_values": [
+        225494,
+        195,
+        19,
+        12,
+        4,
+        11,
+        9,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "Total Length of Bwd Packets",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 6760,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-5172.346, 517234.6]",
+        "(517234.6, 1034469.2]",
+        "(1034469.2, 1551703.8]",
+        "(1551703.8, 2068938.4]",
+        "(2068938.4, 2586173.0]",
+        "(2586173.0, 3103407.6]",
+        "(3103407.6, 3620642.2]",
+        "(3620642.2, 4137876.8]",
+        "(4137876.8, 4655111.4]",
+        "(4655111.4, 5172346.0]"
+      ],
+      "chart_values": [
+        225617,
+        77,
+        28,
+        9,
+        4,
+        1,
+        3,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "name": "Fwd Packet Length Max",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 1891,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-11.68, 1168.0]",
+        "(1168.0, 2336.0]",
+        "(2336.0, 3504.0]",
+        "(3504.0, 4672.0]",
+        "(4672.0, 5840.0]",
+        "(5840.0, 7008.0]",
+        "(7008.0, 8176.0]",
+        "(8176.0, 9344.0]",
+        "(9344.0, 10512.0]",
+        "(10512.0, 11680.0]"
+      ],
+      "chart_values": [
+        206392,
+        4395,
+        592,
+        2931,
+        3934,
+        4,
+        2410,
+        2078,
+        1507,
+        1502
+      ]
+    },
+    {
+      "name": "Fwd Packet Length Min",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 151,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-1.472, 147.2]",
+        "(147.2, 294.4]",
+        "(294.4, 441.6]",
+        "(441.6, 588.8]",
+        "(588.8, 736.0]",
+        "(736.0, 883.2]",
+        "(883.2, 1030.4]",
+        "(1030.4, 1177.6]",
+        "(1177.6, 1324.8]",
+        "(1324.8, 1472.0]"
+      ],
+      "chart_values": [
+        222282,
+        189,
+        15,
+        3,
+        2,
+        3,
+        31,
+        1,
+        0,
+        3219
+      ]
+    },
+    {
+      "name": "Fwd Packet Length Mean",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 7401,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-3.867, 386.7]",
+        "(386.7, 773.4]",
+        "(773.4, 1160.1]",
+        "(1160.1, 1546.8]",
+        "(1546.8, 1933.5]",
+        "(1933.5, 2320.2]",
+        "(2320.2, 2706.9]",
+        "(2706.9, 3093.6]",
+        "(3093.6, 3480.3]",
+        "(3480.3, 3867.0]"
+      ],
+      "chart_values": [
+        207372,
+        500,
+        156,
+        3771,
+        5182,
+        5689,
+        2872,
+        196,
+        5,
+        2
+      ]
+    },
+    {
+      "name": "Fwd Packet Length Std",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 9555,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-6.693, 669.264]",
+        "(669.264, 1338.529]",
+        "(1338.529, 2007.793]",
+        "(2007.793, 2677.058]",
+        "(2677.058, 3346.322]",
+        "(3346.322, 4015.587]",
+        "(4015.587, 4684.851]",
+        "(4684.851, 5354.116]",
+        "(5354.116, 6023.38]",
+        "(6023.38, 6692.645]"
+      ],
+      "chart_values": [
+        210600,
+        698,
+        1889,
+        4403,
+        3050,
+        2156,
+        1433,
+        1392,
+        122,
+        2
+      ]
+    },
+    {
+      "name": "Bwd Packet Length Max",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 1945,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-11.68, 1168.0]",
+        "(1168.0, 2336.0]",
+        "(2336.0, 3504.0]",
+        "(3504.0, 4672.0]",
+        "(4672.0, 5840.0]",
+        "(5840.0, 7008.0]",
+        "(7008.0, 8176.0]",
+        "(8176.0, 9344.0]",
+        "(9344.0, 10512.0]",
+        "(10512.0, 11680.0]"
+      ],
+      "chart_values": [
+        134510,
+        6429,
+        3368,
+        16822,
+        22118,
+        0,
+        13291,
+        11840,
+        8663,
+        8704
+      ]
+    },
+    {
+      "name": "Bwd Packet Length Min",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 343,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-1.46, 146.0]",
+        "(146.0, 292.0]",
+        "(292.0, 438.0]",
+        "(438.0, 584.0]",
+        "(584.0, 730.0]",
+        "(730.0, 876.0]",
+        "(876.0, 1022.0]",
+        "(1022.0, 1168.0]",
+        "(1168.0, 1314.0]",
+        "(1314.0, 1460.0]"
+      ],
+      "chart_values": [
+        220855,
+        4501,
+        284,
+        1,
+        0,
+        1,
+        11,
+        0,
+        0,
+        92
+      ]
+    },
+    {
+      "name": "Bwd Packet Length Mean",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 8655,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-5.8, 580.05]",
+        "(580.05, 1160.1]",
+        "(1160.1, 1740.15]",
+        "(1740.15, 2320.2]",
+        "(2320.2, 2900.25]",
+        "(2900.25, 3480.3]",
+        "(3480.3, 4060.35]",
+        "(4060.35, 4640.4]",
+        "(4640.4, 5220.45]",
+        "(5220.45, 5800.5]"
+      ],
+      "chart_values": [
+        139267,
+        3379,
+        4019,
+        37758,
+        32558,
+        8446,
+        317,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "Bwd Packet Length Std",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 9650,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-8.195, 819.466]",
+        "(819.466, 1638.932]",
+        "(1638.932, 2458.398]",
+        "(2458.398, 3277.864]",
+        "(3277.864, 4097.33]",
+        "(4097.33, 4916.796]",
+        "(4916.796, 5736.262]",
+        "(5736.262, 6555.728]",
+        "(6555.728, 7375.194]",
+        "(7375.194, 8194.66]"
+      ],
+      "chart_values": [
+        141261,
+        5198,
+        24249,
+        15743,
+        14568,
+        15805,
+        218,
+        8404,
+        298,
+        1
+      ]
+    },
+    {
+      "name": "Flow Bytes/s",
+      "dtype": "float64",
+      "missing_count": 4,
+      "unique_count": 202293,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-14082000.0, 196200000.0]",
+        "(196200000.0, 404400000.0]",
+        "(404400000.0, 612600000.0]",
+        "(612600000.0, 820800000.0]",
+        "(820800000.0, 1029000000.0]",
+        "(1029000000.0, 1237200000.0]",
+        "(1237200000.0, 1445400000.0]",
+        "(1445400000.0, 1653600000.0]",
+        "(1653600000.0, 1861800000.0]",
+        "(1861800000.0, 2070000000.0]"
+      ],
+      "chart_values": [
+        225626,
+        20,
+        5,
+        31,
+        0,
+        24,
+        0,
+        0,
+        0,
+        5
+      ]
+    },
+    {
+      "name": "Flow Packets/s",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 194094,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-2005000.0, -1500000.0]",
+        "(-1500000.0, -1000000.0]",
+        "(-1000000.0, -500000.0]",
+        "(-500000.0, 0.0]",
+        "(0.0, 500000.0]",
+        "(500000.0, 1000000.0]",
+        "(1000000.0, 1500000.0]",
+        "(1500000.0, 2000000.0]",
+        "(2000000.0, 2500000.0]",
+        "(2500000.0, 3000000.0]"
+      ],
+      "chart_values": [
+        2,
+        0,
+        0,
+        0,
+        223343,
+        1884,
+        49,
+        419,
+        1,
+        13
+      ]
+    },
+    {
+      "name": "Flow IAT Mean",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 193666,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-107001.001, 10699999.1]",
+        "(10699999.1, 21399999.2]",
+        "(21399999.2, 32099999.3]",
+        "(32099999.3, 42799999.4]",
+        "(42799999.4, 53499999.5]",
+        "(53499999.5, 64199999.6]",
+        "(64199999.6, 74899999.7]",
+        "(74899999.7, 85599999.8]",
+        "(85599999.8, 96299999.9]",
+        "(96299999.9, 107000000.0]"
+      ],
+      "chart_values": [
+        224921,
+        382,
+        311,
+        120,
+        1,
+        9,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "Flow IAT Std",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 159622,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-69200.0, 6920000.0]",
+        "(6920000.0, 13840000.0]",
+        "(13840000.0, 20760000.0]",
+        "(20760000.0, 27680000.0]",
+        "(27680000.0, 34600000.0]",
+        "(34600000.0, 41520000.0]",
+        "(41520000.0, 48440000.0]",
+        "(48440000.0, 55360000.0]",
+        "(55360000.0, 62280000.0]",
+        "(62280000.0, 69200000.0]"
+      ],
+      "chart_values": [
+        192308,
+        1964,
+        12794,
+        17273,
+        1007,
+        127,
+        88,
+        64,
+        59,
+        61
+      ]
+    },
+    {
+      "name": "Flow IAT Max",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 139745,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-120001.001, 11999999.1]",
+        "(11999999.1, 23999999.2]",
+        "(23999999.2, 35999999.3]",
+        "(35999999.3, 47999999.4]",
+        "(47999999.4, 59999999.5]",
+        "(59999999.5, 71999999.6]",
+        "(71999999.6, 83999999.7]",
+        "(83999999.7, 95999999.8]",
+        "(95999999.8, 107999999.9]",
+        "(107999999.9, 120000000.0]"
+      ],
+      "chart_values": [
+        190498,
+        2619,
+        559,
+        159,
+        1714,
+        8831,
+        11423,
+        8396,
+        1433,
+        113
+      ]
+    },
+    {
+      "name": "Flow IAT Min",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 11093,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-107012.012, 10699989.2]",
+        "(10699989.2, 21399990.4]",
+        "(21399990.4, 32099991.6]",
+        "(32099991.6, 42799992.8]",
+        "(42799992.8, 53499994.0]",
+        "(53499994.0, 64199995.2]",
+        "(64199995.2, 74899996.4]",
+        "(74899996.4, 85599997.6]",
+        "(85599997.6, 96299998.8]",
+        "(96299998.8, 107000000.0]"
+      ],
+      "chart_values": [
+        225615,
+        3,
+        116,
+        0,
+        1,
+        9,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "Fwd IAT Total",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 78049,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-120000.0, 12000000.0]",
+        "(12000000.0, 24000000.0]",
+        "(24000000.0, 36000000.0]",
+        "(36000000.0, 48000000.0]",
+        "(48000000.0, 60000000.0]",
+        "(60000000.0, 72000000.0]",
+        "(72000000.0, 84000000.0]",
+        "(84000000.0, 96000000.0]",
+        "(96000000.0, 108000000.0]",
+        "(108000000.0, 120000000.0]"
+      ],
+      "chart_values": [
+        187592,
+        1641,
+        529,
+        362,
+        399,
+        4079,
+        14408,
+        7476,
+        5771,
+        3488
+      ]
+    },
+    {
+      "name": "Fwd IAT Mean",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 95095,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-120000.0, 12000000.0]",
+        "(12000000.0, 24000000.0]",
+        "(24000000.0, 36000000.0]",
+        "(36000000.0, 48000000.0]",
+        "(48000000.0, 60000000.0]",
+        "(60000000.0, 72000000.0]",
+        "(72000000.0, 84000000.0]",
+        "(84000000.0, 96000000.0]",
+        "(96000000.0, 108000000.0]",
+        "(108000000.0, 120000000.0]"
+      ],
+      "chart_values": [
+        208705,
+        15978,
+        542,
+        94,
+        79,
+        97,
+        67,
+        63,
+        63,
+        57
+      ]
+    },
+    {
+      "name": "Fwd IAT Std",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 91184,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-76700.0, 7670000.0]",
+        "(7670000.0, 15340000.0]",
+        "(15340000.0, 23010000.0]",
+        "(23010000.0, 30680000.0]",
+        "(30680000.0, 38350000.0]",
+        "(38350000.0, 46020000.0]",
+        "(46020000.0, 53690000.0]",
+        "(53690000.0, 61360000.0]",
+        "(61360000.0, 69030000.0]",
+        "(69030000.0, 76700000.0]"
+      ],
+      "chart_values": [
+        193681,
+        944,
+        1677,
+        14211,
+        11480,
+        3158,
+        562,
+        22,
+        7,
+        3
+      ]
+    },
+    {
+      "name": "Fwd IAT Max",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 77978,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-120000.0, 12000000.0]",
+        "(12000000.0, 24000000.0]",
+        "(24000000.0, 36000000.0]",
+        "(36000000.0, 48000000.0]",
+        "(48000000.0, 60000000.0]",
+        "(60000000.0, 72000000.0]",
+        "(72000000.0, 84000000.0]",
+        "(84000000.0, 96000000.0]",
+        "(96000000.0, 108000000.0]",
+        "(108000000.0, 120000000.0]"
+      ],
+      "chart_values": [
+        192112,
+        1228,
+        385,
+        152,
+        1694,
+        7299,
+        12051,
+        8171,
+        2549,
+        104
+      ]
+    },
+    {
+      "name": "Fwd IAT Min",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 8820,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-120012.012, 11999989.2]",
+        "(11999989.2, 23999990.4]",
+        "(23999990.4, 35999991.6]",
+        "(35999991.6, 47999992.8]",
+        "(47999992.8, 59999994.0]",
+        "(59999994.0, 71999995.2]",
+        "(71999995.2, 83999996.4]",
+        "(83999996.4, 95999997.6]",
+        "(95999997.6, 107999998.8]",
+        "(107999998.8, 120000000.0]"
+      ],
+      "chart_values": [
+        225006,
+        132,
+        113,
+        78,
+        68,
+        98,
+        67,
+        63,
+        57,
+        63
+      ]
+    },
+    {
+      "name": "Bwd IAT Total",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 101942,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-120000.0, 12000000.0]",
+        "(12000000.0, 24000000.0]",
+        "(24000000.0, 36000000.0]",
+        "(36000000.0, 48000000.0]",
+        "(48000000.0, 60000000.0]",
+        "(60000000.0, 72000000.0]",
+        "(72000000.0, 84000000.0]",
+        "(84000000.0, 96000000.0]",
+        "(96000000.0, 108000000.0]",
+        "(108000000.0, 120000000.0]"
+      ],
+      "chart_values": [
+        209327,
+        1650,
+        406,
+        299,
+        370,
+        2098,
+        4153,
+        2296,
+        1720,
+        3426
+      ]
+    },
+    {
+      "name": "Bwd IAT Mean",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 117311,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-120000.0, 12000000.0]",
+        "(12000000.0, 24000000.0]",
+        "(24000000.0, 36000000.0]",
+        "(36000000.0, 48000000.0]",
+        "(48000000.0, 60000000.0]",
+        "(60000000.0, 72000000.0]",
+        "(72000000.0, 84000000.0]",
+        "(84000000.0, 96000000.0]",
+        "(96000000.0, 108000000.0]",
+        "(108000000.0, 120000000.0]"
+      ],
+      "chart_values": [
+        223780,
+        1204,
+        83,
+        111,
+        230,
+        88,
+        67,
+        63,
+        62,
+        57
+      ]
+    },
+    {
+      "name": "Bwd IAT Std",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 113859,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-76700.0, 7670000.0]",
+        "(7670000.0, 15340000.0]",
+        "(15340000.0, 23010000.0]",
+        "(23010000.0, 30680000.0]",
+        "(30680000.0, 38350000.0]",
+        "(38350000.0, 46020000.0]",
+        "(46020000.0, 53690000.0]",
+        "(53690000.0, 61360000.0]",
+        "(61360000.0, 69030000.0]",
+        "(69030000.0, 76700000.0]"
+      ],
+      "chart_values": [
+        215632,
+        790,
+        1639,
+        5827,
+        1805,
+        24,
+        4,
+        10,
+        11,
+        3
+      ]
+    },
+    {
+      "name": "Bwd IAT Max",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 101379,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-120000.0, 12000000.0]",
+        "(12000000.0, 24000000.0]",
+        "(24000000.0, 36000000.0]",
+        "(36000000.0, 48000000.0]",
+        "(48000000.0, 60000000.0]",
+        "(60000000.0, 72000000.0]",
+        "(72000000.0, 84000000.0]",
+        "(84000000.0, 96000000.0]",
+        "(96000000.0, 108000000.0]",
+        "(108000000.0, 120000000.0]"
+      ],
+      "chart_values": [
+        214289,
+        844,
+        183,
+        102,
+        1531,
+        2544,
+        3291,
+        2375,
+        497,
+        89
+      ]
+    },
+    {
+      "name": "Bwd IAT Min",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 3787,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-120000.0, 12000000.0]",
+        "(12000000.0, 24000000.0]",
+        "(24000000.0, 36000000.0]",
+        "(36000000.0, 48000000.0]",
+        "(48000000.0, 60000000.0]",
+        "(60000000.0, 72000000.0]",
+        "(72000000.0, 84000000.0]",
+        "(84000000.0, 96000000.0]",
+        "(96000000.0, 108000000.0]",
+        "(108000000.0, 120000000.0]"
+      ],
+      "chart_values": [
+        224986,
+        66,
+        59,
+        79,
+        218,
+        88,
+        67,
+        63,
+        62,
+        57
+      ]
+    },
+    {
+      "name": "Fwd PSH Flags",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 2,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-0.001, 0.5]",
+        "(0.5, 1.0]"
+      ],
+      "chart_values": [
+        218245,
+        7500
+      ]
+    },
+    {
+      "name": "Bwd PSH Flags",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 1,
+      "kind": "numeric",
+      "chart_labels": [
+        "0"
+      ],
+      "chart_values": [
+        225745
+      ]
+    },
+    {
+      "name": "Fwd URG Flags",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 1,
+      "kind": "numeric",
+      "chart_labels": [
+        "0"
+      ],
+      "chart_values": [
+        225745
+      ]
+    },
+    {
+      "name": "Bwd URG Flags",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 1,
+      "kind": "numeric",
+      "chart_labels": [
+        "0"
+      ],
+      "chart_values": [
+        225745
+      ]
+    },
+    {
+      "name": "Fwd Header Length",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 714,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-39.396, 3939.6]",
+        "(3939.6, 7879.2]",
+        "(7879.2, 11818.8]",
+        "(11818.8, 15758.4]",
+        "(15758.4, 19698.0]",
+        "(19698.0, 23637.6]",
+        "(23637.6, 27577.2]",
+        "(27577.2, 31516.8]",
+        "(31516.8, 35456.4]",
+        "(35456.4, 39396.0]"
+      ],
+      "chart_values": [
+        225569,
+        111,
+        25,
+        11,
+        11,
+        4,
+        3,
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "Bwd Header Length",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 806,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-58.852, 5885.2]",
+        "(5885.2, 11770.4]",
+        "(11770.4, 17655.6]",
+        "(17655.6, 23540.8]",
+        "(23540.8, 29426.0]",
+        "(29426.0, 35311.2]",
+        "(35311.2, 41196.4]",
+        "(41196.4, 47081.6]",
+        "(47081.6, 52966.8]",
+        "(52966.8, 58852.0]"
+      ],
+      "chart_values": [
+        225572,
+        113,
+        24,
+        15,
+        7,
+        6,
+        2,
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "name": "Fwd Packets/s",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 192230,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-3000.0, 300000.0]",
+        "(300000.0, 600000.0]",
+        "(600000.0, 900000.0]",
+        "(900000.0, 1200000.0]",
+        "(1200000.0, 1500000.0]",
+        "(1500000.0, 1800000.0]",
+        "(1800000.0, 2100000.0]",
+        "(2100000.0, 2400000.0]",
+        "(2400000.0, 2700000.0]",
+        "(2700000.0, 3000000.0]"
+      ],
+      "chart_values": [
+        222770,
+        878,
+        1508,
+        149,
+        40,
+        0,
+        394,
+        0,
+        0,
+        6
+      ]
+    },
+    {
+      "name": "Bwd Packets/s",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 144444,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-2000.0, 200000.0]",
+        "(200000.0, 400000.0]",
+        "(400000.0, 600000.0]",
+        "(600000.0, 800000.0]",
+        "(800000.0, 1000000.0]",
+        "(1000000.0, 1200000.0]",
+        "(1200000.0, 1400000.0]",
+        "(1400000.0, 1600000.0]",
+        "(1600000.0, 1800000.0]",
+        "(1800000.0, 2000000.0]"
+      ],
+      "chart_values": [
+        225551,
+        120,
+        27,
+        6,
+        33,
+        0,
+        1,
+        0,
+        0,
+        7
+      ]
+    },
+    {
+      "name": "Min Packet Length",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 109,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-0.337, 33.7]",
+        "(33.7, 67.4]",
+        "(67.4, 101.1]",
+        "(101.1, 134.8]",
+        "(134.8, 168.5]",
+        "(168.5, 202.2]",
+        "(202.2, 235.9]",
+        "(235.9, 269.6]",
+        "(269.6, 303.3]",
+        "(303.3, 337.0]"
+      ],
+      "chart_values": [
+        202532,
+        22158,
+        854,
+        11,
+        54,
+        40,
+        45,
+        32,
+        18,
+        1
+      ]
+    },
+    {
+      "name": "Max Packet Length",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 2352,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-11.68, 1168.0]",
+        "(1168.0, 2336.0]",
+        "(2336.0, 3504.0]",
+        "(3504.0, 4672.0]",
+        "(4672.0, 5840.0]",
+        "(5840.0, 7008.0]",
+        "(7008.0, 8176.0]",
+        "(8176.0, 9344.0]",
+        "(9344.0, 10512.0]",
+        "(10512.0, 11680.0]"
+      ],
+      "chart_values": [
+        116481,
+        9610,
+        3856,
+        19749,
+        26051,
+        4,
+        15701,
+        13918,
+        10170,
+        10205
+      ]
+    },
+    {
+      "name": "Packet Length Mean",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 11680,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-1.937, 193.683]",
+        "(193.683, 387.367]",
+        "(387.367, 581.05]",
+        "(581.05, 774.733]",
+        "(774.733, 968.417]",
+        "(968.417, 1162.1]",
+        "(1162.1, 1355.783]",
+        "(1355.783, 1549.467]",
+        "(1549.467, 1743.15]",
+        "(1743.15, 1936.833]"
+      ],
+      "chart_values": [
+        117682,
+        7291,
+        2881,
+        9232,
+        23924,
+        3229,
+        44672,
+        16294,
+        534,
+        6
+      ]
+    },
+    {
+      "name": "Packet Length Std",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 13502,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-4.732, 473.152]",
+        "(473.152, 946.304]",
+        "(946.304, 1419.457]",
+        "(1419.457, 1892.609]",
+        "(1892.609, 2365.761]",
+        "(2365.761, 2838.913]",
+        "(2838.913, 3312.066]",
+        "(3312.066, 3785.218]",
+        "(3785.218, 4258.37]",
+        "(4258.37, 4731.522]"
+      ],
+      "chart_values": [
+        118987,
+        9447,
+        3954,
+        19286,
+        28386,
+        19557,
+        12218,
+        6993,
+        6643,
+        274
+      ]
+    },
+    {
+      "name": "Packet Length Variance",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 13502,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-22400.0, 2240000.0]",
+        "(2240000.0, 4480000.0]",
+        "(4480000.0, 6720000.0]",
+        "(6720000.0, 8960000.0]",
+        "(8960000.0, 11200000.0]",
+        "(11200000.0, 13440000.0]",
+        "(13440000.0, 15680000.0]",
+        "(15680000.0, 17920000.0]",
+        "(17920000.0, 20160000.0]",
+        "(20160000.0, 22400000.0]"
+      ],
+      "chart_values": [
+        135238,
+        33281,
+        20565,
+        14330,
+        13354,
+        2032,
+        37,
+        6634,
+        268,
+        6
+      ]
+    },
+    {
+      "name": "FIN Flag Count",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 2,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-0.001, 0.5]",
+        "(0.5, 1.0]"
+      ],
+      "chart_values": [
+        225142,
+        603
+      ]
+    },
+    {
+      "name": "SYN Flag Count",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 2,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-0.001, 0.5]",
+        "(0.5, 1.0]"
+      ],
+      "chart_values": [
+        218245,
+        7500
+      ]
+    },
+    {
+      "name": "RST Flag Count",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 2,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-0.001, 0.5]",
+        "(0.5, 1.0]"
+      ],
+      "chart_values": [
+        225718,
+        27
+      ]
+    },
+    {
+      "name": "PSH Flag Count",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 2,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-0.001, 0.5]",
+        "(0.5, 1.0]"
+      ],
+      "chart_values": [
+        146472,
+        79273
+      ]
+    },
+    {
+      "name": "ACK Flag Count",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 2,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-0.001, 0.5]",
+        "(0.5, 1.0]"
+      ],
+      "chart_values": [
+        111865,
+        113880
+      ]
+    },
+    {
+      "name": "URG Flag Count",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 2,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-0.001, 0.5]",
+        "(0.5, 1.0]"
+      ],
+      "chart_values": [
+        193971,
+        31774
+      ]
+    },
+    {
+      "name": "CWE Flag Count",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 1,
+      "kind": "numeric",
+      "chart_labels": [
+        "0"
+      ],
+      "chart_values": [
+        225745
+      ]
+    },
+    {
+      "name": "ECE Flag Count",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 2,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-0.001, 0.5]",
+        "(0.5, 1.0]"
+      ],
+      "chart_values": [
+        225718,
+        27
+      ]
+    },
+    {
+      "name": "Down/Up Ratio",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 8,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-0.007, 0.875]",
+        "(0.875, 1.75]",
+        "(1.75, 2.625]",
+        "(2.625, 3.5]",
+        "(3.5, 4.375]",
+        "(4.375, 5.25]",
+        "(5.25, 6.125]",
+        "(6.125, 7.0]"
+      ],
+      "chart_values": [
+        97309,
+        88989,
+        21669,
+        745,
+        181,
+        9989,
+        6213,
+        650
+      ]
+    },
+    {
+      "name": "Average Packet Size",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 11270,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-2.528, 252.8]",
+        "(252.8, 505.6]",
+        "(505.6, 758.4]",
+        "(758.4, 1011.2]",
+        "(1011.2, 1264.0]",
+        "(1264.0, 1516.8]",
+        "(1516.8, 1769.6]",
+        "(1769.6, 2022.4]",
+        "(2022.4, 2275.2]",
+        "(2275.2, 2528.0]"
+      ],
+      "chart_values": [
+        119227,
+        8039,
+        5079,
+        28480,
+        3490,
+        44598,
+        16263,
+        531,
+        30,
+        8
+      ]
+    },
+    {
+      "name": "Avg Fwd Segment Size",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 7401,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-3.867, 386.7]",
+        "(386.7, 773.4]",
+        "(773.4, 1160.1]",
+        "(1160.1, 1546.8]",
+        "(1546.8, 1933.5]",
+        "(1933.5, 2320.2]",
+        "(2320.2, 2706.9]",
+        "(2706.9, 3093.6]",
+        "(3093.6, 3480.3]",
+        "(3480.3, 3867.0]"
+      ],
+      "chart_values": [
+        207372,
+        500,
+        156,
+        3771,
+        5182,
+        5689,
+        2872,
+        196,
+        5,
+        2
+      ]
+    },
+    {
+      "name": "Avg Bwd Segment Size",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 8655,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-5.8, 580.05]",
+        "(580.05, 1160.1]",
+        "(1160.1, 1740.15]",
+        "(1740.15, 2320.2]",
+        "(2320.2, 2900.25]",
+        "(2900.25, 3480.3]",
+        "(3480.3, 4060.35]",
+        "(4060.35, 4640.4]",
+        "(4640.4, 5220.45]",
+        "(5220.45, 5800.5]"
+      ],
+      "chart_values": [
+        139267,
+        3379,
+        4019,
+        37758,
+        32558,
+        8446,
+        317,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "Fwd Header Length.1",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 714,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-39.396, 3939.6]",
+        "(3939.6, 7879.2]",
+        "(7879.2, 11818.8]",
+        "(11818.8, 15758.4]",
+        "(15758.4, 19698.0]",
+        "(19698.0, 23637.6]",
+        "(23637.6, 27577.2]",
+        "(27577.2, 31516.8]",
+        "(31516.8, 35456.4]",
+        "(35456.4, 39396.0]"
+      ],
+      "chart_values": [
+        225569,
+        111,
+        25,
+        11,
+        11,
+        4,
+        3,
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "Fwd Avg Bytes/Bulk",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 1,
+      "kind": "numeric",
+      "chart_labels": [
+        "0"
+      ],
+      "chart_values": [
+        225745
+      ]
+    },
+    {
+      "name": "Fwd Avg Packets/Bulk",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 1,
+      "kind": "numeric",
+      "chart_labels": [
+        "0"
+      ],
+      "chart_values": [
+        225745
+      ]
+    },
+    {
+      "name": "Fwd Avg Bulk Rate",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 1,
+      "kind": "numeric",
+      "chart_labels": [
+        "0"
+      ],
+      "chart_values": [
+        225745
+      ]
+    },
+    {
+      "name": "Bwd Avg Bytes/Bulk",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 1,
+      "kind": "numeric",
+      "chart_labels": [
+        "0"
+      ],
+      "chart_values": [
+        225745
+      ]
+    },
+    {
+      "name": "Bwd Avg Packets/Bulk",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 1,
+      "kind": "numeric",
+      "chart_labels": [
+        "0"
+      ],
+      "chart_values": [
+        225745
+      ]
+    },
+    {
+      "name": "Bwd Avg Bulk Rate",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 1,
+      "kind": "numeric",
+      "chart_labels": [
+        "0"
+      ],
+      "chart_values": [
+        225745
+      ]
+    },
+    {
+      "name": "Subflow Fwd Packets",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 297,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-0.931, 194.1]",
+        "(194.1, 387.2]",
+        "(387.2, 580.3]",
+        "(580.3, 773.4]",
+        "(773.4, 966.5]",
+        "(966.5, 1159.6]",
+        "(1159.6, 1352.7]",
+        "(1352.7, 1545.8]",
+        "(1545.8, 1738.9]",
+        "(1738.9, 1932.0]"
+      ],
+      "chart_values": [
+        225610,
+        85,
+        26,
+        10,
+        1,
+        3,
+        3,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "name": "Subflow Fwd Bytes",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 3831,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-183.012, 18301.2]",
+        "(18301.2, 36602.4]",
+        "(36602.4, 54903.6]",
+        "(54903.6, 73204.8]",
+        "(73204.8, 91506.0]",
+        "(91506.0, 109807.2]",
+        "(109807.2, 128108.4]",
+        "(128108.4, 146409.6]",
+        "(146409.6, 164710.8]",
+        "(164710.8, 183012.0]"
+      ],
+      "chart_values": [
+        225494,
+        195,
+        19,
+        12,
+        4,
+        11,
+        9,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "Subflow Bwd Packets",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 367,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-2.942, 294.2]",
+        "(294.2, 588.4]",
+        "(588.4, 882.6]",
+        "(882.6, 1176.8]",
+        "(1176.8, 1471.0]",
+        "(1471.0, 1765.2]",
+        "(1765.2, 2059.4]",
+        "(2059.4, 2353.6]",
+        "(2353.6, 2647.8]",
+        "(2647.8, 2942.0]"
+      ],
+      "chart_values": [
+        225613,
+        84,
+        23,
+        13,
+        4,
+        2,
+        1,
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "Subflow Bwd Bytes",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 6760,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-5172.346, 517234.6]",
+        "(517234.6, 1034469.2]",
+        "(1034469.2, 1551703.8]",
+        "(1551703.8, 2068938.4]",
+        "(2068938.4, 2586173.0]",
+        "(2586173.0, 3103407.6]",
+        "(3103407.6, 3620642.2]",
+        "(3620642.2, 4137876.8]",
+        "(4137876.8, 4655111.4]",
+        "(4655111.4, 5172346.0]"
+      ],
+      "chart_values": [
+        225617,
+        77,
+        28,
+        9,
+        4,
+        1,
+        3,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "name": "Init_Win_bytes_forward",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 1804,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-66.536, 6552.6]",
+        "(6552.6, 13106.2]",
+        "(13106.2, 19659.8]",
+        "(19659.8, 26213.4]",
+        "(26213.4, 32767.0]",
+        "(32767.0, 39320.6]",
+        "(39320.6, 45874.2]",
+        "(45874.2, 52427.8]",
+        "(52427.8, 58981.4]",
+        "(58981.4, 65535.0]"
+      ],
+      "chart_values": [
+        143767,
+        72638,
+        405,
+        35,
+        7017,
+        63,
+        79,
+        15,
+        1,
+        1725
+      ]
+    },
+    {
+      "name": "Init_Win_bytes_backward",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 1922,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-66.536, 6552.6]",
+        "(6552.6, 13106.2]",
+        "(13106.2, 19659.8]",
+        "(19659.8, 26213.4]",
+        "(26213.4, 32767.0]",
+        "(32767.0, 39320.6]",
+        "(39320.6, 45874.2]",
+        "(45874.2, 52427.8]",
+        "(52427.8, 58981.4]",
+        "(58981.4, 65535.0]"
+      ],
+      "chart_values": [
+        222694,
+        317,
+        553,
+        63,
+        1155,
+        144,
+        229,
+        20,
+        2,
+        568
+      ]
+    },
+    {
+      "name": "act_data_pkt_fwd",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 234,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-1.931, 193.1]",
+        "(193.1, 386.2]",
+        "(386.2, 579.3]",
+        "(579.3, 772.4]",
+        "(772.4, 965.5]",
+        "(965.5, 1158.6]",
+        "(1158.6, 1351.7]",
+        "(1351.7, 1544.8]",
+        "(1544.8, 1737.9]",
+        "(1737.9, 1931.0]"
+      ],
+      "chart_values": [
+        225658,
+        57,
+        18,
+        3,
+        1,
+        3,
+        0,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "min_seg_size_forward",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 8,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-0.052, 6.5]",
+        "(6.5, 13.0]",
+        "(13.0, 19.5]",
+        "(19.5, 26.0]",
+        "(26.0, 32.5]",
+        "(32.5, 39.0]",
+        "(39.0, 45.5]",
+        "(45.5, 52.0]"
+      ],
+      "chart_values": [
+        54,
+        0,
+        0,
+        199093,
+        24244,
+        0,
+        2353,
+        1
+      ]
+    },
+    {
+      "name": "Active Mean",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 40409,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-100000.0, 10000000.0]",
+        "(10000000.0, 20000000.0]",
+        "(20000000.0, 30000000.0]",
+        "(30000000.0, 40000000.0]",
+        "(40000000.0, 50000000.0]",
+        "(50000000.0, 60000000.0]",
+        "(60000000.0, 70000000.0]",
+        "(70000000.0, 80000000.0]",
+        "(80000000.0, 90000000.0]",
+        "(90000000.0, 100000000.0]"
+      ],
+      "chart_values": [
+        225719,
+        16,
+        7,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "Active Std",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 5669,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-39500.0, 3950000.0]",
+        "(3950000.0, 7900000.0]",
+        "(7900000.0, 11850000.0]",
+        "(11850000.0, 15800000.0]",
+        "(15800000.0, 19750000.0]",
+        "(19750000.0, 23700000.0]",
+        "(23700000.0, 27650000.0]",
+        "(27650000.0, 31600000.0]",
+        "(31600000.0, 35550000.0]",
+        "(35550000.0, 39500000.0]"
+      ],
+      "chart_values": [
+        225663,
+        68,
+        10,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "name": "Active Max",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 40313,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-100000.0, 10000000.0]",
+        "(10000000.0, 20000000.0]",
+        "(20000000.0, 30000000.0]",
+        "(30000000.0, 40000000.0]",
+        "(40000000.0, 50000000.0]",
+        "(50000000.0, 60000000.0]",
+        "(60000000.0, 70000000.0]",
+        "(70000000.0, 80000000.0]",
+        "(80000000.0, 90000000.0]",
+        "(90000000.0, 100000000.0]"
+      ],
+      "chart_values": [
+        225641,
+        80,
+        19,
+        0,
+        1,
+        3,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "Active Min",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 38393,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-100000.0, 10000000.0]",
+        "(10000000.0, 20000000.0]",
+        "(20000000.0, 30000000.0]",
+        "(30000000.0, 40000000.0]",
+        "(40000000.0, 50000000.0]",
+        "(50000000.0, 60000000.0]",
+        "(60000000.0, 70000000.0]",
+        "(70000000.0, 80000000.0]",
+        "(80000000.0, 90000000.0]",
+        "(90000000.0, 100000000.0]"
+      ],
+      "chart_values": [
+        225724,
+        13,
+        5,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "Idle Mean",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 35285,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-120000.0, 12000000.0]",
+        "(12000000.0, 24000000.0]",
+        "(24000000.0, 36000000.0]",
+        "(36000000.0, 48000000.0]",
+        "(48000000.0, 60000000.0]",
+        "(60000000.0, 72000000.0]",
+        "(72000000.0, 84000000.0]",
+        "(84000000.0, 96000000.0]",
+        "(96000000.0, 108000000.0]",
+        "(108000000.0, 120000000.0]"
+      ],
+      "chart_values": [
+        191569,
+        1852,
+        2172,
+        12268,
+        4424,
+        2301,
+        5776,
+        3908,
+        1386,
+        89
+      ]
+    },
+    {
+      "name": "Idle Std",
+      "dtype": "float64",
+      "missing_count": 0,
+      "unique_count": 5857,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-65300.0, 6530000.0]",
+        "(6530000.0, 13060000.0]",
+        "(13060000.0, 19590000.0]",
+        "(19590000.0, 26120000.0]",
+        "(26120000.0, 32650000.0]",
+        "(32650000.0, 39180000.0]",
+        "(39180000.0, 45710000.0]",
+        "(45710000.0, 52240000.0]",
+        "(52240000.0, 58770000.0]",
+        "(58770000.0, 65300000.0]"
+      ],
+      "chart_values": [
+        208620,
+        62,
+        25,
+        44,
+        53,
+        2039,
+        5396,
+        4513,
+        3521,
+        1472
+      ]
+    },
+    {
+      "name": "Idle Max",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 33002,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-120000.0, 12000000.0]",
+        "(12000000.0, 24000000.0]",
+        "(24000000.0, 36000000.0]",
+        "(36000000.0, 48000000.0]",
+        "(48000000.0, 60000000.0]",
+        "(60000000.0, 72000000.0]",
+        "(72000000.0, 84000000.0]",
+        "(84000000.0, 96000000.0]",
+        "(96000000.0, 108000000.0]",
+        "(108000000.0, 120000000.0]"
+      ],
+      "chart_values": [
+        191527,
+        1845,
+        392,
+        154,
+        1721,
+        8868,
+        11381,
+        8362,
+        1406,
+        89
+      ]
+    },
+    {
+      "name": "Idle Min",
+      "dtype": "int64",
+      "missing_count": 0,
+      "unique_count": 48018,
+      "kind": "numeric",
+      "chart_labels": [
+        "(-120000.0, 12000000.0]",
+        "(12000000.0, 24000000.0]",
+        "(24000000.0, 36000000.0]",
+        "(36000000.0, 48000000.0]",
+        "(48000000.0, 60000000.0]",
+        "(60000000.0, 72000000.0]",
+        "(72000000.0, 84000000.0]",
+        "(84000000.0, 96000000.0]",
+        "(96000000.0, 108000000.0]",
+        "(108000000.0, 120000000.0]"
+      ],
+      "chart_values": [
+        208135,
+        2309,
+        376,
+        165,
+        1300,
+        2301,
+        5776,
+        3908,
+        1386,
+        89
+      ]
+    },
+    {
+      "name": "Label",
+      "dtype": "str",
+      "missing_count": 0,
+      "unique_count": 2,
+      "kind": "categorical",
+      "chart_labels": [
+        "DDoS",
+        "BENIGN"
+      ],
+      "chart_values": [
+        128027,
+        97718
+      ]
+    }
+  ],
+  "feature_importance": {
+    "available": true,
+    "reason": null,
+    "items": [
+      {
+        "feature": "Avg Fwd Segment Size",
+        "importance": 0.11921865182139241
+      },
+      {
+        "feature": "Fwd Packet Length Mean",
+        "importance": 0.07623240035555746
+      },
+      {
+        "feature": "Init_Win_bytes_forward",
+        "importance": 0.07362252479750349
+      },
+      {
+        "feature": "act_data_pkt_fwd",
+        "importance": 0.05090310394144135
+      },
+      {
+        "feature": "Fwd Packet Length Max",
+        "importance": 0.04946810460770768
+      },
+      {
+        "feature": "Total Length of Fwd Packets",
+        "importance": 0.046932880235554884
+      },
+      {
+        "feature": "Bwd Packet Length Mean",
+        "importance": 0.046782255336842236
+      },
+      {
+        "feature": "Subflow Fwd Bytes",
+        "importance": 0.04139046522578634
+      },
+      {
+        "feature": "Fwd IAT Std",
+        "importance": 0.040756681632564254
+      },
+      {
+        "feature": "Bwd Packet Length Max",
+        "importance": 0.029372493230801794
+      },
+      {
+        "feature": "Destination Port",
+        "importance": 0.029169304969039002
+      },
+      {
+        "feature": "Subflow Fwd Packets",
+        "importance": 0.028021841149157116
+      },
+      {
+        "feature": "Fwd Header Length.1",
+        "importance": 0.026963718255579142
+      },
+      {
+        "feature": "Fwd Packet Length Std",
+        "importance": 0.02430118486120249
+      },
+      {
+        "feature": "Total Fwd Packets",
+        "importance": 0.023854014478134913
+      }
+    ]
+  },
+  "class_distribution": {
+    "labels": [
+      "DDoS",
+      "BENIGN"
+    ],
+    "values": [
+      128027,
+      97718
+    ],
+    "total": 225745
+  },
+  "metrics": {
+    "accuracy": 0.9999778511151963,
+    "balanced_accuracy": 0.9999804725639523,
+    "precision_macro": 0.9999744180097212,
+    "recall_macro": 0.9999804725639523,
+    "f1_macro": 0.9999774447689451,
+    "confusion_matrix": [
+      [
+        19544,
+        0
+      ],
+      [
+        1,
+        25604
+      ]
+    ],
+    "classification_report": "              precision    recall  f1-score   support\n\n      BENIGN       1.00      1.00      1.00     19544\n        DDoS       1.00      1.00      1.00     25605\n\n    accuracy                           1.00     45149\n   macro avg       1.00      1.00      1.00     45149\nweighted avg       1.00      1.00      1.00     45149\n",
+    "labels": [
+      "BENIGN",
+      "DDoS"
+    ]
+  }
+}
